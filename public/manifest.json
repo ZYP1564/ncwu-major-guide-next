@@ -1,0 +1,12 @@
+{
+  "name": "华水专业指南 · 华北水利水电大学",
+  "short_name": "华水专业指南",
+  "description": "2026级新生专业指南 · 71个专业全覆盖 · 真实数据助你选对专业",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a5fb4",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
